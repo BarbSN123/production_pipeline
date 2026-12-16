@@ -1,9 +1,273 @@
 {
-  "generated_at": "2026-12-16 06:04:21",
+  "generated_at": "2026-12-16 22:51:41",
   "records": [
     {
       "Branch": "Park Street",
       "Branch ID": "53",
+      "Date": "2026-12-23",
+      "Slot Time": "16:30:00",
+      "Period": "Lunch",
+      "Customer Type": "Adult",
+      "Food Type": "NON-VEG",
+      "Plan": "Christmas Deal(4@3529)",
+      "Price": 882,
+      "Original Price": 929
+    },
+    {
+      "Branch": "Park Street",
+      "Branch ID": "53",
+      "Date": "2026-12-23",
+      "Slot Time": "17:00:00",
+      "Period": "Lunch",
+      "Customer Type": "Adult",
+      "Food Type": "NON-VEG",
+      "Plan": "Christmas Deal(4@3529)",
+      "Price": 882,
+      "Original Price": 929
+    },
+    {
+      "Branch": "Park Street",
+      "Branch ID": "53",
+      "Date": "2026-12-23",
+      "Slot Time": "17:30:00",
+      "Period": "Lunch",
+      "Customer Type": "Adult",
+      "Food Type": "NON-VEG",
+      "Plan": "Christmas Deal(4@3529)",
+      "Price": 882,
+      "Original Price": 929
+    },
+    {
+      "Branch": "Park Street",
+      "Branch ID": "53",
+      "Date": "2026-12-23",
+      "Slot Time": "18:00:00",
+      "Period": "Dinner",
+      "Customer Type": "Adult",
+      "Food Type": "NON-VEG",
+      "Plan": "Christmas Deal(4@4099)",
+      "Price": 1025,
+      "Original Price": 1139
+    },
+    {
+      "Branch": "Park Street",
+      "Branch ID": "53",
+      "Date": "2026-12-23",
+      "Slot Time": "19:00:00",
+      "Period": "Dinner",
+      "Customer Type": "Adult",
+      "Food Type": "NON-VEG",
+      "Plan": "Christmas Deal(4@4099)",
+      "Price": 1025,
+      "Original Price": 1139
+    },
+    {
+      "Branch": "Park Street",
+      "Branch ID": "53",
+      "Date": "2026-12-23",
+      "Slot Time": "19:30:00",
+      "Period": "Dinner",
+      "Customer Type": "Adult",
+      "Food Type": "NON-VEG",
+      "Plan": "Christmas Deal(4@4099)",
+      "Price": 1025,
+      "Original Price": 1139
+    },
+    {
+      "Branch": "Park Street",
+      "Branch ID": "53",
+      "Date": "2026-12-23",
+      "Slot Time": "20:00:00",
+      "Period": "Dinner",
+      "Customer Type": "Adult",
+      "Food Type": "NON-VEG",
+      "Plan": "Christmas Deal(4@4099)",
+      "Price": 1025,
+      "Original Price": 1139
+    },
+    {
+      "Branch": "Park Street",
+      "Branch ID": "53",
+      "Date": "2026-12-23",
+      "Slot Time": "20:30:00",
+      "Period": "Dinner",
+      "Customer Type": "Adult",
+      "Food Type": "NON-VEG",
+      "Plan": "Christmas Deal(4@4099)",
+      "Price": 1025,
+      "Original Price": 1139
+    },
+    {
+      "Branch": "Park Street",
+      "Branch ID": "53",
+      "Date": "2026-12-23",
+      "Slot Time": "21:00:00",
+      "Period": "Dinner",
+      "Customer Type": "Adult",
+      "Food Type": "NON-VEG",
+      "Plan": "Christmas Deal(4@4099)",
+      "Price": 1025,
+      "Original Price": 1139
+    },
+    {
+      "Branch": "Park Street",
+      "Branch ID": "53",
+      "Date": "2026-12-23",
+      "Slot Time": "21:30:00",
+      "Period": "Dinner",
+      "Customer Type": "Adult",
+      "Food Type": "NON-VEG",
+      "Plan": "Christmas Deal(4@4099)",
+      "Price": 1025,
+      "Original Price": 1139
+    },
+    {
+      "Branch": "Park Street",
+      "Branch ID": "53",
+      "Date": "2026-12-24",
+      "Slot Time": "12:00:00",
+      "Period": "Lunch",
+      "Customer Type": "Adult",
+      "Food Type": "NON-VEG",
+      "Plan": "Veg / Non-Veg",
+      "Price": 779,
+      "Original Price": 859
+    },
+    {
+      "Branch": "Park Street",
+      "Branch ID": "53",
+      "Date": "2026-12-24",
+      "Slot Time": "12:00:00",
+      "Period": "Lunch",
+      "Customer Type": "Child",
+      "Food Type": "VEG",
+      "Plan": "Kid (6-9 years)",
+      "Price": 449,
+      "Original Price": 449
+    },
+    {
+      "Branch": "Park Street",
+      "Branch ID": "53",
+      "Date": "2026-12-24",
+      "Slot Time": "12:30:00",
+      "Period": "Lunch",
+      "Customer Type": "Adult",
+      "Food Type": "NON-VEG",
+      "Plan": "Sizzling 6@787",
+      "Price": 787,
+      "Original Price": 859
+    },
+    {
+      "Branch": "Park Street",
+      "Branch ID": "53",
+      "Date": "2026-12-24",
+      "Slot Time": "12:30:00",
+      "Period": "Lunch",
+      "Customer Type": "Adult",
+      "Food Type": "NON-VEG",
+      "Plan": "Pay Day Deal(4@3249)",
+      "Price": 812,
+      "Original Price": 859
+    },
+    {
+      "Branch": "Park Street",
+      "Branch ID": "53",
+      "Date": "2026-12-24",
+      "Slot Time": "12:30:00",
+      "Period": "Lunch",
+      "Customer Type": "Adult",
+      "Food Type": "NON-VEG",
+      "Plan": "Couple deal with 2 free beverages",
+      "Price": 859,
+      "Original Price": 859
+    },
+    {
+      "Branch": "Park Street",
+      "Branch ID": "53",
+      "Date": "2026-12-24",
+      "Slot Time": "12:30:00",
+      "Period": "Lunch",
+      "Customer Type": "Adult",
+      "Food Type": "VEG",
+      "Plan": "VEG",
+      "Price": 809,
+      "Original Price": 809
+    },
+    {
+      "Branch": "Park Street",
+      "Branch ID": "53",
+      "Date": "2026-12-24",
+      "Slot Time": "12:30:00",
+      "Period": "Lunch",
+      "Customer Type": "Adult",
+      "Food Type": "NON-VEG",
+      "Plan": "NON-VEG",
+      "Price": 859,
+      "Original Price": 859
+    },
+    {
+      "Branch": "Park Street",
+      "Branch ID": "53",
+      "Date": "2026-12-24",
+      "Slot Time": "12:30:00",
+      "Period": "Lunch",
+      "Customer Type": "Adult",
+      "Food Type": "NON-VEG",
+      "Plan": "Student (10-21 yrs)",
+      "Price": 809,
+      "Original Price": 859
+    },
+    {
+      "Branch": "Park Street",
+      "Branch ID": "53",
+      "Date": "2026-12-24",
+      "Slot Time": "12:30:00",
+      "Period": "Lunch",
+      "Customer Type": "Child",
+      "Food Type": "VEG",
+      "Plan": "Kid (6-9 years)",
+      "Price": 449,
+      "Original Price": 449
+    },
+    {
+      "Branch": "Park Street",
+      "Branch ID": "53",
+      "Date": "2026-12-24",
+      "Slot Time": "13:00:00",
+      "Period": "Lunch",
+      "Customer Type": "Adult",
+      "Food Type": "NON-VEG",
+      "Plan": "Sizzling 6@787",
+      "Price": 787,
+      "Original Price": 859
+    },
+    {
+      "Branch": "Park Street",
+      "Branch ID": "53",
+      "Date": "2026-12-24",
+      "Slot Time": "13:00:00",
+      "Period": "Lunch",
+      "Customer Type": "Adult",
+      "Food Type": "NON-VEG",
+      "Plan": "Pay Day Deal(4@3249)",
+      "Price": 812,
+      "Original Price": 859
+    },
+    {
+      "Branch": "Park Street",
+      "Branch ID": "53",
+      "Date": "2026-12-24",
+      "Slot Time": "13:00:00",
+      "Period": "Lunch",
+      "Customer Type": "Adult",
+      "Food Type": "NON-VEG",
+      "Plan": "Couple deal with 2 free beverages",
+      "Price": 859,
+      "Original Price": 859
+    },
+    {
+      "Branch": "Park Street",
+      "Branch ID": "53",
       "Date": "2026-12-24",
       "Slot Time": "13:00:00",
       "Period": "Lunch",
@@ -13644,6 +13908,160 @@
       "Plan": "Christmas Deal(4@3129)",
       "Price": 782,
       "Original Price": 829
+    },
+    {
+      "Branch": "Phoenix Centaurus, Gachibowli",
+      "Branch ID": "646",
+      "Date": "2026-12-16",
+      "Slot Time": "12:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Phoenix Centaurus, Gachibowli",
+      "Branch ID": "646",
+      "Date": "2026-12-16",
+      "Slot Time": "12:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Phoenix Centaurus, Gachibowli",
+      "Branch ID": "646",
+      "Date": "2026-12-16",
+      "Slot Time": "13:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Phoenix Centaurus, Gachibowli",
+      "Branch ID": "646",
+      "Date": "2026-12-16",
+      "Slot Time": "13:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Phoenix Centaurus, Gachibowli",
+      "Branch ID": "646",
+      "Date": "2026-12-16",
+      "Slot Time": "14:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Phoenix Centaurus, Gachibowli",
+      "Branch ID": "646",
+      "Date": "2026-12-16",
+      "Slot Time": "14:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Phoenix Centaurus, Gachibowli",
+      "Branch ID": "646",
+      "Date": "2026-12-16",
+      "Slot Time": "15:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Phoenix Centaurus, Gachibowli",
+      "Branch ID": "646",
+      "Date": "2026-12-16",
+      "Slot Time": "15:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Phoenix Centaurus, Gachibowli",
+      "Branch ID": "646",
+      "Date": "2026-12-16",
+      "Slot Time": "16:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Phoenix Centaurus, Gachibowli",
+      "Branch ID": "646",
+      "Date": "2026-12-16",
+      "Slot Time": "16:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Phoenix Centaurus, Gachibowli",
+      "Branch ID": "646",
+      "Date": "2026-12-16",
+      "Slot Time": "17:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Phoenix Centaurus, Gachibowli",
+      "Branch ID": "646",
+      "Date": "2026-12-16",
+      "Slot Time": "17:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Phoenix Centaurus, Gachibowli",
+      "Branch ID": "646",
+      "Date": "2026-12-16",
+      "Slot Time": "18:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Phoenix Centaurus, Gachibowli",
+      "Branch ID": "646",
+      "Date": "2026-12-16",
+      "Slot Time": "18:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Phoenix Centaurus, Gachibowli",
+      "Branch ID": "646",
+      "Date": "2026-12-16",
+      "Slot Time": "19:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Phoenix Centaurus, Gachibowli",
+      "Branch ID": "646",
+      "Date": "2026-12-16",
+      "Slot Time": "19:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Phoenix Centaurus, Gachibowli",
+      "Branch ID": "646",
+      "Date": "2026-12-16",
+      "Slot Time": "20:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Phoenix Centaurus, Gachibowli",
+      "Branch ID": "646",
+      "Date": "2026-12-16",
+      "Slot Time": "20:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Phoenix Centaurus, Gachibowli",
+      "Branch ID": "646",
+      "Date": "2026-12-16",
+      "Slot Time": "21:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Phoenix Centaurus, Gachibowli",
+      "Branch ID": "646",
+      "Date": "2026-12-16",
+      "Slot Time": "21:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Phoenix Centaurus, Gachibowli",
+      "Branch ID": "646",
+      "Date": "2026-12-16",
+      "Slot Time": "22:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Phoenix Centaurus, Gachibowli",
+      "Branch ID": "646",
+      "Date": "2026-12-16",
+      "Slot Time": "22:30:00",
+      "Error": "Failed to fetch"
     },
     {
       "Branch": "Phoenix Centaurus, Gachibowli",
@@ -42072,6 +42490,160 @@
       "Plan": "Christmas Deal(4@3649)",
       "Price": 912,
       "Original Price": 989
+    },
+    {
+      "Branch": "Lulu Global Mall, Rajajinagar",
+      "Branch ID": "487",
+      "Date": "2026-12-16",
+      "Slot Time": "12:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Lulu Global Mall, Rajajinagar",
+      "Branch ID": "487",
+      "Date": "2026-12-16",
+      "Slot Time": "12:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Lulu Global Mall, Rajajinagar",
+      "Branch ID": "487",
+      "Date": "2026-12-16",
+      "Slot Time": "13:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Lulu Global Mall, Rajajinagar",
+      "Branch ID": "487",
+      "Date": "2026-12-16",
+      "Slot Time": "13:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Lulu Global Mall, Rajajinagar",
+      "Branch ID": "487",
+      "Date": "2026-12-16",
+      "Slot Time": "14:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Lulu Global Mall, Rajajinagar",
+      "Branch ID": "487",
+      "Date": "2026-12-16",
+      "Slot Time": "14:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Lulu Global Mall, Rajajinagar",
+      "Branch ID": "487",
+      "Date": "2026-12-16",
+      "Slot Time": "15:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Lulu Global Mall, Rajajinagar",
+      "Branch ID": "487",
+      "Date": "2026-12-16",
+      "Slot Time": "15:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Lulu Global Mall, Rajajinagar",
+      "Branch ID": "487",
+      "Date": "2026-12-16",
+      "Slot Time": "16:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Lulu Global Mall, Rajajinagar",
+      "Branch ID": "487",
+      "Date": "2026-12-16",
+      "Slot Time": "16:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Lulu Global Mall, Rajajinagar",
+      "Branch ID": "487",
+      "Date": "2026-12-16",
+      "Slot Time": "17:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Lulu Global Mall, Rajajinagar",
+      "Branch ID": "487",
+      "Date": "2026-12-16",
+      "Slot Time": "17:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Lulu Global Mall, Rajajinagar",
+      "Branch ID": "487",
+      "Date": "2026-12-16",
+      "Slot Time": "18:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Lulu Global Mall, Rajajinagar",
+      "Branch ID": "487",
+      "Date": "2026-12-16",
+      "Slot Time": "18:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Lulu Global Mall, Rajajinagar",
+      "Branch ID": "487",
+      "Date": "2026-12-16",
+      "Slot Time": "19:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Lulu Global Mall, Rajajinagar",
+      "Branch ID": "487",
+      "Date": "2026-12-16",
+      "Slot Time": "19:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Lulu Global Mall, Rajajinagar",
+      "Branch ID": "487",
+      "Date": "2026-12-16",
+      "Slot Time": "20:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Lulu Global Mall, Rajajinagar",
+      "Branch ID": "487",
+      "Date": "2026-12-16",
+      "Slot Time": "20:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Lulu Global Mall, Rajajinagar",
+      "Branch ID": "487",
+      "Date": "2026-12-16",
+      "Slot Time": "21:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Lulu Global Mall, Rajajinagar",
+      "Branch ID": "487",
+      "Date": "2026-12-16",
+      "Slot Time": "21:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Lulu Global Mall, Rajajinagar",
+      "Branch ID": "487",
+      "Date": "2026-12-16",
+      "Slot Time": "22:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Lulu Global Mall, Rajajinagar",
+      "Branch ID": "487",
+      "Date": "2026-12-16",
+      "Slot Time": "22:30:00",
+      "Error": "Failed to fetch"
     },
     {
       "Branch": "Lulu Global Mall, Rajajinagar",
@@ -68808,6 +69380,160 @@
       "Plan": "Christmas Deal(4@2699)",
       "Price": 675,
       "Original Price": 729
+    },
+    {
+      "Branch": "Rukmani Colony AS Rao Nagar Hyderabad",
+      "Branch ID": "133",
+      "Date": "2026-12-16",
+      "Slot Time": "12:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Rukmani Colony AS Rao Nagar Hyderabad",
+      "Branch ID": "133",
+      "Date": "2026-12-16",
+      "Slot Time": "12:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Rukmani Colony AS Rao Nagar Hyderabad",
+      "Branch ID": "133",
+      "Date": "2026-12-16",
+      "Slot Time": "13:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Rukmani Colony AS Rao Nagar Hyderabad",
+      "Branch ID": "133",
+      "Date": "2026-12-16",
+      "Slot Time": "13:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Rukmani Colony AS Rao Nagar Hyderabad",
+      "Branch ID": "133",
+      "Date": "2026-12-16",
+      "Slot Time": "14:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Rukmani Colony AS Rao Nagar Hyderabad",
+      "Branch ID": "133",
+      "Date": "2026-12-16",
+      "Slot Time": "14:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Rukmani Colony AS Rao Nagar Hyderabad",
+      "Branch ID": "133",
+      "Date": "2026-12-16",
+      "Slot Time": "15:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Rukmani Colony AS Rao Nagar Hyderabad",
+      "Branch ID": "133",
+      "Date": "2026-12-16",
+      "Slot Time": "15:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Rukmani Colony AS Rao Nagar Hyderabad",
+      "Branch ID": "133",
+      "Date": "2026-12-16",
+      "Slot Time": "16:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Rukmani Colony AS Rao Nagar Hyderabad",
+      "Branch ID": "133",
+      "Date": "2026-12-16",
+      "Slot Time": "16:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Rukmani Colony AS Rao Nagar Hyderabad",
+      "Branch ID": "133",
+      "Date": "2026-12-16",
+      "Slot Time": "17:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Rukmani Colony AS Rao Nagar Hyderabad",
+      "Branch ID": "133",
+      "Date": "2026-12-16",
+      "Slot Time": "17:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Rukmani Colony AS Rao Nagar Hyderabad",
+      "Branch ID": "133",
+      "Date": "2026-12-16",
+      "Slot Time": "18:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Rukmani Colony AS Rao Nagar Hyderabad",
+      "Branch ID": "133",
+      "Date": "2026-12-16",
+      "Slot Time": "18:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Rukmani Colony AS Rao Nagar Hyderabad",
+      "Branch ID": "133",
+      "Date": "2026-12-16",
+      "Slot Time": "19:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Rukmani Colony AS Rao Nagar Hyderabad",
+      "Branch ID": "133",
+      "Date": "2026-12-16",
+      "Slot Time": "19:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Rukmani Colony AS Rao Nagar Hyderabad",
+      "Branch ID": "133",
+      "Date": "2026-12-16",
+      "Slot Time": "20:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Rukmani Colony AS Rao Nagar Hyderabad",
+      "Branch ID": "133",
+      "Date": "2026-12-16",
+      "Slot Time": "20:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Rukmani Colony AS Rao Nagar Hyderabad",
+      "Branch ID": "133",
+      "Date": "2026-12-16",
+      "Slot Time": "21:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Rukmani Colony AS Rao Nagar Hyderabad",
+      "Branch ID": "133",
+      "Date": "2026-12-16",
+      "Slot Time": "21:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Rukmani Colony AS Rao Nagar Hyderabad",
+      "Branch ID": "133",
+      "Date": "2026-12-16",
+      "Slot Time": "22:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Rukmani Colony AS Rao Nagar Hyderabad",
+      "Branch ID": "133",
+      "Date": "2026-12-16",
+      "Slot Time": "22:30:00",
+      "Error": "Failed to fetch"
     },
     {
       "Branch": "Rukmani Colony AS Rao Nagar Hyderabad",
@@ -97091,6 +97817,160 @@
     {
       "Branch": "Sachivalaya Marg",
       "Branch ID": "75",
+      "Date": "2026-12-16",
+      "Slot Time": "12:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Sachivalaya Marg",
+      "Branch ID": "75",
+      "Date": "2026-12-16",
+      "Slot Time": "12:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Sachivalaya Marg",
+      "Branch ID": "75",
+      "Date": "2026-12-16",
+      "Slot Time": "13:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Sachivalaya Marg",
+      "Branch ID": "75",
+      "Date": "2026-12-16",
+      "Slot Time": "13:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Sachivalaya Marg",
+      "Branch ID": "75",
+      "Date": "2026-12-16",
+      "Slot Time": "14:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Sachivalaya Marg",
+      "Branch ID": "75",
+      "Date": "2026-12-16",
+      "Slot Time": "14:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Sachivalaya Marg",
+      "Branch ID": "75",
+      "Date": "2026-12-16",
+      "Slot Time": "15:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Sachivalaya Marg",
+      "Branch ID": "75",
+      "Date": "2026-12-16",
+      "Slot Time": "15:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Sachivalaya Marg",
+      "Branch ID": "75",
+      "Date": "2026-12-16",
+      "Slot Time": "16:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Sachivalaya Marg",
+      "Branch ID": "75",
+      "Date": "2026-12-16",
+      "Slot Time": "16:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Sachivalaya Marg",
+      "Branch ID": "75",
+      "Date": "2026-12-16",
+      "Slot Time": "17:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Sachivalaya Marg",
+      "Branch ID": "75",
+      "Date": "2026-12-16",
+      "Slot Time": "17:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Sachivalaya Marg",
+      "Branch ID": "75",
+      "Date": "2026-12-16",
+      "Slot Time": "18:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Sachivalaya Marg",
+      "Branch ID": "75",
+      "Date": "2026-12-16",
+      "Slot Time": "18:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Sachivalaya Marg",
+      "Branch ID": "75",
+      "Date": "2026-12-16",
+      "Slot Time": "19:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Sachivalaya Marg",
+      "Branch ID": "75",
+      "Date": "2026-12-16",
+      "Slot Time": "19:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Sachivalaya Marg",
+      "Branch ID": "75",
+      "Date": "2026-12-16",
+      "Slot Time": "20:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Sachivalaya Marg",
+      "Branch ID": "75",
+      "Date": "2026-12-16",
+      "Slot Time": "20:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Sachivalaya Marg",
+      "Branch ID": "75",
+      "Date": "2026-12-16",
+      "Slot Time": "21:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Sachivalaya Marg",
+      "Branch ID": "75",
+      "Date": "2026-12-16",
+      "Slot Time": "21:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Sachivalaya Marg",
+      "Branch ID": "75",
+      "Date": "2026-12-16",
+      "Slot Time": "22:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Sachivalaya Marg",
+      "Branch ID": "75",
+      "Date": "2026-12-16",
+      "Slot Time": "22:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Sachivalaya Marg",
+      "Branch ID": "75",
       "Date": "2026-12-17",
       "Slot Time": "12:00:00",
       "Period": "Lunch",
@@ -125443,6 +126323,160 @@
       "Plan": "Christmas Deal(4@4099)",
       "Price": 1025,
       "Original Price": 1129
+    },
+    {
+      "Branch": "Times Square, Sakinaka",
+      "Branch ID": "407",
+      "Date": "2026-12-16",
+      "Slot Time": "12:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Times Square, Sakinaka",
+      "Branch ID": "407",
+      "Date": "2026-12-16",
+      "Slot Time": "12:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Times Square, Sakinaka",
+      "Branch ID": "407",
+      "Date": "2026-12-16",
+      "Slot Time": "13:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Times Square, Sakinaka",
+      "Branch ID": "407",
+      "Date": "2026-12-16",
+      "Slot Time": "13:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Times Square, Sakinaka",
+      "Branch ID": "407",
+      "Date": "2026-12-16",
+      "Slot Time": "14:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Times Square, Sakinaka",
+      "Branch ID": "407",
+      "Date": "2026-12-16",
+      "Slot Time": "14:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Times Square, Sakinaka",
+      "Branch ID": "407",
+      "Date": "2026-12-16",
+      "Slot Time": "15:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Times Square, Sakinaka",
+      "Branch ID": "407",
+      "Date": "2026-12-16",
+      "Slot Time": "15:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Times Square, Sakinaka",
+      "Branch ID": "407",
+      "Date": "2026-12-16",
+      "Slot Time": "16:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Times Square, Sakinaka",
+      "Branch ID": "407",
+      "Date": "2026-12-16",
+      "Slot Time": "16:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Times Square, Sakinaka",
+      "Branch ID": "407",
+      "Date": "2026-12-16",
+      "Slot Time": "17:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Times Square, Sakinaka",
+      "Branch ID": "407",
+      "Date": "2026-12-16",
+      "Slot Time": "17:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Times Square, Sakinaka",
+      "Branch ID": "407",
+      "Date": "2026-12-16",
+      "Slot Time": "18:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Times Square, Sakinaka",
+      "Branch ID": "407",
+      "Date": "2026-12-16",
+      "Slot Time": "18:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Times Square, Sakinaka",
+      "Branch ID": "407",
+      "Date": "2026-12-16",
+      "Slot Time": "19:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Times Square, Sakinaka",
+      "Branch ID": "407",
+      "Date": "2026-12-16",
+      "Slot Time": "19:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Times Square, Sakinaka",
+      "Branch ID": "407",
+      "Date": "2026-12-16",
+      "Slot Time": "20:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Times Square, Sakinaka",
+      "Branch ID": "407",
+      "Date": "2026-12-16",
+      "Slot Time": "20:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Times Square, Sakinaka",
+      "Branch ID": "407",
+      "Date": "2026-12-16",
+      "Slot Time": "21:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Times Square, Sakinaka",
+      "Branch ID": "407",
+      "Date": "2026-12-16",
+      "Slot Time": "21:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Times Square, Sakinaka",
+      "Branch ID": "407",
+      "Date": "2026-12-16",
+      "Slot Time": "22:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Times Square, Sakinaka",
+      "Branch ID": "407",
+      "Date": "2026-12-16",
+      "Slot Time": "22:30:00",
+      "Error": "Failed to fetch"
     },
     {
       "Branch": "Times Square, Sakinaka",
@@ -154199,6 +155233,167 @@
     {
       "Branch": "Salapuria Sattva Knowledge City",
       "Branch ID": "604",
+      "Date": "2026-12-16",
+      "Slot Time": "12:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Salapuria Sattva Knowledge City",
+      "Branch ID": "604",
+      "Date": "2026-12-16",
+      "Slot Time": "12:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Salapuria Sattva Knowledge City",
+      "Branch ID": "604",
+      "Date": "2026-12-16",
+      "Slot Time": "13:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Salapuria Sattva Knowledge City",
+      "Branch ID": "604",
+      "Date": "2026-12-16",
+      "Slot Time": "13:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Salapuria Sattva Knowledge City",
+      "Branch ID": "604",
+      "Date": "2026-12-16",
+      "Slot Time": "14:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Salapuria Sattva Knowledge City",
+      "Branch ID": "604",
+      "Date": "2026-12-16",
+      "Slot Time": "14:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Salapuria Sattva Knowledge City",
+      "Branch ID": "604",
+      "Date": "2026-12-16",
+      "Slot Time": "15:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Salapuria Sattva Knowledge City",
+      "Branch ID": "604",
+      "Date": "2026-12-16",
+      "Slot Time": "15:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Salapuria Sattva Knowledge City",
+      "Branch ID": "604",
+      "Date": "2026-12-16",
+      "Slot Time": "15:45:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Salapuria Sattva Knowledge City",
+      "Branch ID": "604",
+      "Date": "2026-12-16",
+      "Slot Time": "16:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Salapuria Sattva Knowledge City",
+      "Branch ID": "604",
+      "Date": "2026-12-16",
+      "Slot Time": "17:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Salapuria Sattva Knowledge City",
+      "Branch ID": "604",
+      "Date": "2026-12-16",
+      "Slot Time": "17:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Salapuria Sattva Knowledge City",
+      "Branch ID": "604",
+      "Date": "2026-12-16",
+      "Slot Time": "18:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Salapuria Sattva Knowledge City",
+      "Branch ID": "604",
+      "Date": "2026-12-16",
+      "Slot Time": "18:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Salapuria Sattva Knowledge City",
+      "Branch ID": "604",
+      "Date": "2026-12-16",
+      "Slot Time": "19:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Salapuria Sattva Knowledge City",
+      "Branch ID": "604",
+      "Date": "2026-12-16",
+      "Slot Time": "19:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Salapuria Sattva Knowledge City",
+      "Branch ID": "604",
+      "Date": "2026-12-16",
+      "Slot Time": "20:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Salapuria Sattva Knowledge City",
+      "Branch ID": "604",
+      "Date": "2026-12-16",
+      "Slot Time": "20:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Salapuria Sattva Knowledge City",
+      "Branch ID": "604",
+      "Date": "2026-12-16",
+      "Slot Time": "21:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Salapuria Sattva Knowledge City",
+      "Branch ID": "604",
+      "Date": "2026-12-16",
+      "Slot Time": "21:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Salapuria Sattva Knowledge City",
+      "Branch ID": "604",
+      "Date": "2026-12-16",
+      "Slot Time": "22:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Salapuria Sattva Knowledge City",
+      "Branch ID": "604",
+      "Date": "2026-12-16",
+      "Slot Time": "22:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Salapuria Sattva Knowledge City",
+      "Branch ID": "604",
+      "Date": "2026-12-16",
+      "Slot Time": "22:45:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Salapuria Sattva Knowledge City",
+      "Branch ID": "604",
       "Date": "2026-12-17",
       "Slot Time": "12:00:00",
       "Period": "Lunch",
@@ -182315,6 +183510,160 @@
     {
       "Branch": "Sector 5, Salt Lake",
       "Branch ID": "52",
+      "Date": "2026-12-16",
+      "Slot Time": "12:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Sector 5, Salt Lake",
+      "Branch ID": "52",
+      "Date": "2026-12-16",
+      "Slot Time": "12:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Sector 5, Salt Lake",
+      "Branch ID": "52",
+      "Date": "2026-12-16",
+      "Slot Time": "13:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Sector 5, Salt Lake",
+      "Branch ID": "52",
+      "Date": "2026-12-16",
+      "Slot Time": "13:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Sector 5, Salt Lake",
+      "Branch ID": "52",
+      "Date": "2026-12-16",
+      "Slot Time": "14:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Sector 5, Salt Lake",
+      "Branch ID": "52",
+      "Date": "2026-12-16",
+      "Slot Time": "14:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Sector 5, Salt Lake",
+      "Branch ID": "52",
+      "Date": "2026-12-16",
+      "Slot Time": "15:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Sector 5, Salt Lake",
+      "Branch ID": "52",
+      "Date": "2026-12-16",
+      "Slot Time": "15:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Sector 5, Salt Lake",
+      "Branch ID": "52",
+      "Date": "2026-12-16",
+      "Slot Time": "16:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Sector 5, Salt Lake",
+      "Branch ID": "52",
+      "Date": "2026-12-16",
+      "Slot Time": "16:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Sector 5, Salt Lake",
+      "Branch ID": "52",
+      "Date": "2026-12-16",
+      "Slot Time": "17:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Sector 5, Salt Lake",
+      "Branch ID": "52",
+      "Date": "2026-12-16",
+      "Slot Time": "17:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Sector 5, Salt Lake",
+      "Branch ID": "52",
+      "Date": "2026-12-16",
+      "Slot Time": "18:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Sector 5, Salt Lake",
+      "Branch ID": "52",
+      "Date": "2026-12-16",
+      "Slot Time": "18:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Sector 5, Salt Lake",
+      "Branch ID": "52",
+      "Date": "2026-12-16",
+      "Slot Time": "19:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Sector 5, Salt Lake",
+      "Branch ID": "52",
+      "Date": "2026-12-16",
+      "Slot Time": "19:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Sector 5, Salt Lake",
+      "Branch ID": "52",
+      "Date": "2026-12-16",
+      "Slot Time": "20:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Sector 5, Salt Lake",
+      "Branch ID": "52",
+      "Date": "2026-12-16",
+      "Slot Time": "20:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Sector 5, Salt Lake",
+      "Branch ID": "52",
+      "Date": "2026-12-16",
+      "Slot Time": "21:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Sector 5, Salt Lake",
+      "Branch ID": "52",
+      "Date": "2026-12-16",
+      "Slot Time": "21:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Sector 5, Salt Lake",
+      "Branch ID": "52",
+      "Date": "2026-12-16",
+      "Slot Time": "22:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Sector 5, Salt Lake",
+      "Branch ID": "52",
+      "Date": "2026-12-16",
+      "Slot Time": "22:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Sector 5, Salt Lake",
+      "Branch ID": "52",
       "Date": "2026-12-17",
       "Slot Time": "12:00:00",
       "Period": "Lunch",
@@ -211255,6 +212604,160 @@
       "Plan": "Christmas Deal(4@3699)",
       "Price": 925,
       "Original Price": 999
+    },
+    {
+      "Branch": "Ambience Mall, Sector 24",
+      "Branch ID": "100",
+      "Date": "2026-12-16",
+      "Slot Time": "12:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Ambience Mall, Sector 24",
+      "Branch ID": "100",
+      "Date": "2026-12-16",
+      "Slot Time": "12:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Ambience Mall, Sector 24",
+      "Branch ID": "100",
+      "Date": "2026-12-16",
+      "Slot Time": "13:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Ambience Mall, Sector 24",
+      "Branch ID": "100",
+      "Date": "2026-12-16",
+      "Slot Time": "13:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Ambience Mall, Sector 24",
+      "Branch ID": "100",
+      "Date": "2026-12-16",
+      "Slot Time": "14:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Ambience Mall, Sector 24",
+      "Branch ID": "100",
+      "Date": "2026-12-16",
+      "Slot Time": "14:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Ambience Mall, Sector 24",
+      "Branch ID": "100",
+      "Date": "2026-12-16",
+      "Slot Time": "15:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Ambience Mall, Sector 24",
+      "Branch ID": "100",
+      "Date": "2026-12-16",
+      "Slot Time": "15:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Ambience Mall, Sector 24",
+      "Branch ID": "100",
+      "Date": "2026-12-16",
+      "Slot Time": "16:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Ambience Mall, Sector 24",
+      "Branch ID": "100",
+      "Date": "2026-12-16",
+      "Slot Time": "16:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Ambience Mall, Sector 24",
+      "Branch ID": "100",
+      "Date": "2026-12-16",
+      "Slot Time": "17:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Ambience Mall, Sector 24",
+      "Branch ID": "100",
+      "Date": "2026-12-16",
+      "Slot Time": "17:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Ambience Mall, Sector 24",
+      "Branch ID": "100",
+      "Date": "2026-12-16",
+      "Slot Time": "18:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Ambience Mall, Sector 24",
+      "Branch ID": "100",
+      "Date": "2026-12-16",
+      "Slot Time": "18:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Ambience Mall, Sector 24",
+      "Branch ID": "100",
+      "Date": "2026-12-16",
+      "Slot Time": "19:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Ambience Mall, Sector 24",
+      "Branch ID": "100",
+      "Date": "2026-12-16",
+      "Slot Time": "19:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Ambience Mall, Sector 24",
+      "Branch ID": "100",
+      "Date": "2026-12-16",
+      "Slot Time": "20:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Ambience Mall, Sector 24",
+      "Branch ID": "100",
+      "Date": "2026-12-16",
+      "Slot Time": "20:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Ambience Mall, Sector 24",
+      "Branch ID": "100",
+      "Date": "2026-12-16",
+      "Slot Time": "21:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Ambience Mall, Sector 24",
+      "Branch ID": "100",
+      "Date": "2026-12-16",
+      "Slot Time": "21:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Ambience Mall, Sector 24",
+      "Branch ID": "100",
+      "Date": "2026-12-16",
+      "Slot Time": "22:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Ambience Mall, Sector 24",
+      "Branch ID": "100",
+      "Date": "2026-12-16",
+      "Slot Time": "22:30:00",
+      "Error": "Failed to fetch"
     },
     {
       "Branch": "Ambience Mall, Sector 24",
@@ -240607,6 +242110,160 @@
       "Plan": "Christmas Deal(4@3699)",
       "Price": 925,
       "Original Price": 999
+    },
+    {
+      "Branch": "Stellar IT Park, Sector 62",
+      "Branch ID": "123",
+      "Date": "2026-12-16",
+      "Slot Time": "12:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Stellar IT Park, Sector 62",
+      "Branch ID": "123",
+      "Date": "2026-12-16",
+      "Slot Time": "12:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Stellar IT Park, Sector 62",
+      "Branch ID": "123",
+      "Date": "2026-12-16",
+      "Slot Time": "13:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Stellar IT Park, Sector 62",
+      "Branch ID": "123",
+      "Date": "2026-12-16",
+      "Slot Time": "13:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Stellar IT Park, Sector 62",
+      "Branch ID": "123",
+      "Date": "2026-12-16",
+      "Slot Time": "14:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Stellar IT Park, Sector 62",
+      "Branch ID": "123",
+      "Date": "2026-12-16",
+      "Slot Time": "14:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Stellar IT Park, Sector 62",
+      "Branch ID": "123",
+      "Date": "2026-12-16",
+      "Slot Time": "15:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Stellar IT Park, Sector 62",
+      "Branch ID": "123",
+      "Date": "2026-12-16",
+      "Slot Time": "15:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Stellar IT Park, Sector 62",
+      "Branch ID": "123",
+      "Date": "2026-12-16",
+      "Slot Time": "16:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Stellar IT Park, Sector 62",
+      "Branch ID": "123",
+      "Date": "2026-12-16",
+      "Slot Time": "16:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Stellar IT Park, Sector 62",
+      "Branch ID": "123",
+      "Date": "2026-12-16",
+      "Slot Time": "17:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Stellar IT Park, Sector 62",
+      "Branch ID": "123",
+      "Date": "2026-12-16",
+      "Slot Time": "17:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Stellar IT Park, Sector 62",
+      "Branch ID": "123",
+      "Date": "2026-12-16",
+      "Slot Time": "18:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Stellar IT Park, Sector 62",
+      "Branch ID": "123",
+      "Date": "2026-12-16",
+      "Slot Time": "18:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Stellar IT Park, Sector 62",
+      "Branch ID": "123",
+      "Date": "2026-12-16",
+      "Slot Time": "19:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Stellar IT Park, Sector 62",
+      "Branch ID": "123",
+      "Date": "2026-12-16",
+      "Slot Time": "19:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Stellar IT Park, Sector 62",
+      "Branch ID": "123",
+      "Date": "2026-12-16",
+      "Slot Time": "20:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Stellar IT Park, Sector 62",
+      "Branch ID": "123",
+      "Date": "2026-12-16",
+      "Slot Time": "20:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Stellar IT Park, Sector 62",
+      "Branch ID": "123",
+      "Date": "2026-12-16",
+      "Slot Time": "21:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Stellar IT Park, Sector 62",
+      "Branch ID": "123",
+      "Date": "2026-12-16",
+      "Slot Time": "21:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Stellar IT Park, Sector 62",
+      "Branch ID": "123",
+      "Date": "2026-12-16",
+      "Slot Time": "22:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Stellar IT Park, Sector 62",
+      "Branch ID": "123",
+      "Date": "2026-12-16",
+      "Slot Time": "22:30:00",
+      "Error": "Failed to fetch"
     },
     {
       "Branch": "Stellar IT Park, Sector 62",
@@ -269743,6 +271400,160 @@
       "Plan": "Christmas Deal(4@3599)",
       "Price": 900,
       "Original Price": 969
+    },
+    {
+      "Branch": "Udeshna Building",
+      "Branch ID": "295",
+      "Date": "2026-12-16",
+      "Slot Time": "12:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Udeshna Building",
+      "Branch ID": "295",
+      "Date": "2026-12-16",
+      "Slot Time": "12:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Udeshna Building",
+      "Branch ID": "295",
+      "Date": "2026-12-16",
+      "Slot Time": "13:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Udeshna Building",
+      "Branch ID": "295",
+      "Date": "2026-12-16",
+      "Slot Time": "13:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Udeshna Building",
+      "Branch ID": "295",
+      "Date": "2026-12-16",
+      "Slot Time": "14:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Udeshna Building",
+      "Branch ID": "295",
+      "Date": "2026-12-16",
+      "Slot Time": "14:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Udeshna Building",
+      "Branch ID": "295",
+      "Date": "2026-12-16",
+      "Slot Time": "15:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Udeshna Building",
+      "Branch ID": "295",
+      "Date": "2026-12-16",
+      "Slot Time": "15:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Udeshna Building",
+      "Branch ID": "295",
+      "Date": "2026-12-16",
+      "Slot Time": "16:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Udeshna Building",
+      "Branch ID": "295",
+      "Date": "2026-12-16",
+      "Slot Time": "16:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Udeshna Building",
+      "Branch ID": "295",
+      "Date": "2026-12-16",
+      "Slot Time": "17:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Udeshna Building",
+      "Branch ID": "295",
+      "Date": "2026-12-16",
+      "Slot Time": "17:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Udeshna Building",
+      "Branch ID": "295",
+      "Date": "2026-12-16",
+      "Slot Time": "18:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Udeshna Building",
+      "Branch ID": "295",
+      "Date": "2026-12-16",
+      "Slot Time": "18:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Udeshna Building",
+      "Branch ID": "295",
+      "Date": "2026-12-16",
+      "Slot Time": "19:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Udeshna Building",
+      "Branch ID": "295",
+      "Date": "2026-12-16",
+      "Slot Time": "19:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Udeshna Building",
+      "Branch ID": "295",
+      "Date": "2026-12-16",
+      "Slot Time": "20:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Udeshna Building",
+      "Branch ID": "295",
+      "Date": "2026-12-16",
+      "Slot Time": "20:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Udeshna Building",
+      "Branch ID": "295",
+      "Date": "2026-12-16",
+      "Slot Time": "21:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Udeshna Building",
+      "Branch ID": "295",
+      "Date": "2026-12-16",
+      "Slot Time": "21:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Udeshna Building",
+      "Branch ID": "295",
+      "Date": "2026-12-16",
+      "Slot Time": "22:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Udeshna Building",
+      "Branch ID": "295",
+      "Date": "2026-12-16",
+      "Slot Time": "22:30:00",
+      "Error": "Failed to fetch"
     },
     {
       "Branch": "Udeshna Building",
@@ -298175,6 +299986,160 @@
     {
       "Branch": "Vadapalani",
       "Branch ID": "11",
+      "Date": "2026-12-16",
+      "Slot Time": "12:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Vadapalani",
+      "Branch ID": "11",
+      "Date": "2026-12-16",
+      "Slot Time": "12:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Vadapalani",
+      "Branch ID": "11",
+      "Date": "2026-12-16",
+      "Slot Time": "13:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Vadapalani",
+      "Branch ID": "11",
+      "Date": "2026-12-16",
+      "Slot Time": "13:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Vadapalani",
+      "Branch ID": "11",
+      "Date": "2026-12-16",
+      "Slot Time": "14:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Vadapalani",
+      "Branch ID": "11",
+      "Date": "2026-12-16",
+      "Slot Time": "14:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Vadapalani",
+      "Branch ID": "11",
+      "Date": "2026-12-16",
+      "Slot Time": "15:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Vadapalani",
+      "Branch ID": "11",
+      "Date": "2026-12-16",
+      "Slot Time": "15:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Vadapalani",
+      "Branch ID": "11",
+      "Date": "2026-12-16",
+      "Slot Time": "16:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Vadapalani",
+      "Branch ID": "11",
+      "Date": "2026-12-16",
+      "Slot Time": "16:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Vadapalani",
+      "Branch ID": "11",
+      "Date": "2026-12-16",
+      "Slot Time": "17:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Vadapalani",
+      "Branch ID": "11",
+      "Date": "2026-12-16",
+      "Slot Time": "17:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Vadapalani",
+      "Branch ID": "11",
+      "Date": "2026-12-16",
+      "Slot Time": "18:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Vadapalani",
+      "Branch ID": "11",
+      "Date": "2026-12-16",
+      "Slot Time": "18:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Vadapalani",
+      "Branch ID": "11",
+      "Date": "2026-12-16",
+      "Slot Time": "19:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Vadapalani",
+      "Branch ID": "11",
+      "Date": "2026-12-16",
+      "Slot Time": "19:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Vadapalani",
+      "Branch ID": "11",
+      "Date": "2026-12-16",
+      "Slot Time": "20:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Vadapalani",
+      "Branch ID": "11",
+      "Date": "2026-12-16",
+      "Slot Time": "20:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Vadapalani",
+      "Branch ID": "11",
+      "Date": "2026-12-16",
+      "Slot Time": "21:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Vadapalani",
+      "Branch ID": "11",
+      "Date": "2026-12-16",
+      "Slot Time": "21:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Vadapalani",
+      "Branch ID": "11",
+      "Date": "2026-12-16",
+      "Slot Time": "22:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Vadapalani",
+      "Branch ID": "11",
+      "Date": "2026-12-16",
+      "Slot Time": "22:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Vadapalani",
+      "Branch ID": "11",
       "Date": "2026-12-17",
       "Slot Time": "12:00:00",
       "Period": "Lunch",
@@ -325507,6 +327472,160 @@
       "Plan": "Christmas Deal(4@2999)",
       "Price": 750,
       "Original Price": 799
+    },
+    {
+      "Branch": "The Grand Mall Velachery",
+      "Branch ID": "28",
+      "Date": "2026-12-16",
+      "Slot Time": "12:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "The Grand Mall Velachery",
+      "Branch ID": "28",
+      "Date": "2026-12-16",
+      "Slot Time": "12:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "The Grand Mall Velachery",
+      "Branch ID": "28",
+      "Date": "2026-12-16",
+      "Slot Time": "13:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "The Grand Mall Velachery",
+      "Branch ID": "28",
+      "Date": "2026-12-16",
+      "Slot Time": "13:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "The Grand Mall Velachery",
+      "Branch ID": "28",
+      "Date": "2026-12-16",
+      "Slot Time": "14:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "The Grand Mall Velachery",
+      "Branch ID": "28",
+      "Date": "2026-12-16",
+      "Slot Time": "14:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "The Grand Mall Velachery",
+      "Branch ID": "28",
+      "Date": "2026-12-16",
+      "Slot Time": "15:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "The Grand Mall Velachery",
+      "Branch ID": "28",
+      "Date": "2026-12-16",
+      "Slot Time": "15:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "The Grand Mall Velachery",
+      "Branch ID": "28",
+      "Date": "2026-12-16",
+      "Slot Time": "16:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "The Grand Mall Velachery",
+      "Branch ID": "28",
+      "Date": "2026-12-16",
+      "Slot Time": "16:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "The Grand Mall Velachery",
+      "Branch ID": "28",
+      "Date": "2026-12-16",
+      "Slot Time": "17:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "The Grand Mall Velachery",
+      "Branch ID": "28",
+      "Date": "2026-12-16",
+      "Slot Time": "17:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "The Grand Mall Velachery",
+      "Branch ID": "28",
+      "Date": "2026-12-16",
+      "Slot Time": "18:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "The Grand Mall Velachery",
+      "Branch ID": "28",
+      "Date": "2026-12-16",
+      "Slot Time": "18:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "The Grand Mall Velachery",
+      "Branch ID": "28",
+      "Date": "2026-12-16",
+      "Slot Time": "19:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "The Grand Mall Velachery",
+      "Branch ID": "28",
+      "Date": "2026-12-16",
+      "Slot Time": "19:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "The Grand Mall Velachery",
+      "Branch ID": "28",
+      "Date": "2026-12-16",
+      "Slot Time": "20:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "The Grand Mall Velachery",
+      "Branch ID": "28",
+      "Date": "2026-12-16",
+      "Slot Time": "20:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "The Grand Mall Velachery",
+      "Branch ID": "28",
+      "Date": "2026-12-16",
+      "Slot Time": "21:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "The Grand Mall Velachery",
+      "Branch ID": "28",
+      "Date": "2026-12-16",
+      "Slot Time": "21:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "The Grand Mall Velachery",
+      "Branch ID": "28",
+      "Date": "2026-12-16",
+      "Slot Time": "22:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "The Grand Mall Velachery",
+      "Branch ID": "28",
+      "Date": "2026-12-16",
+      "Slot Time": "22:30:00",
+      "Error": "Failed to fetch"
     },
     {
       "Branch": "The Grand Mall Velachery",
@@ -353095,6 +355214,160 @@
       "Plan": "Christmas Deal(4@3999)",
       "Price": 1000,
       "Original Price": 1069
+    },
+    {
+      "Branch": "Sayaji Hotel, Wakad",
+      "Branch ID": "58",
+      "Date": "2026-12-16",
+      "Slot Time": "12:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Sayaji Hotel, Wakad",
+      "Branch ID": "58",
+      "Date": "2026-12-16",
+      "Slot Time": "12:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Sayaji Hotel, Wakad",
+      "Branch ID": "58",
+      "Date": "2026-12-16",
+      "Slot Time": "13:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Sayaji Hotel, Wakad",
+      "Branch ID": "58",
+      "Date": "2026-12-16",
+      "Slot Time": "13:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Sayaji Hotel, Wakad",
+      "Branch ID": "58",
+      "Date": "2026-12-16",
+      "Slot Time": "14:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Sayaji Hotel, Wakad",
+      "Branch ID": "58",
+      "Date": "2026-12-16",
+      "Slot Time": "14:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Sayaji Hotel, Wakad",
+      "Branch ID": "58",
+      "Date": "2026-12-16",
+      "Slot Time": "15:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Sayaji Hotel, Wakad",
+      "Branch ID": "58",
+      "Date": "2026-12-16",
+      "Slot Time": "15:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Sayaji Hotel, Wakad",
+      "Branch ID": "58",
+      "Date": "2026-12-16",
+      "Slot Time": "16:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Sayaji Hotel, Wakad",
+      "Branch ID": "58",
+      "Date": "2026-12-16",
+      "Slot Time": "16:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Sayaji Hotel, Wakad",
+      "Branch ID": "58",
+      "Date": "2026-12-16",
+      "Slot Time": "17:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Sayaji Hotel, Wakad",
+      "Branch ID": "58",
+      "Date": "2026-12-16",
+      "Slot Time": "17:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Sayaji Hotel, Wakad",
+      "Branch ID": "58",
+      "Date": "2026-12-16",
+      "Slot Time": "18:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Sayaji Hotel, Wakad",
+      "Branch ID": "58",
+      "Date": "2026-12-16",
+      "Slot Time": "18:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Sayaji Hotel, Wakad",
+      "Branch ID": "58",
+      "Date": "2026-12-16",
+      "Slot Time": "19:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Sayaji Hotel, Wakad",
+      "Branch ID": "58",
+      "Date": "2026-12-16",
+      "Slot Time": "19:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Sayaji Hotel, Wakad",
+      "Branch ID": "58",
+      "Date": "2026-12-16",
+      "Slot Time": "20:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Sayaji Hotel, Wakad",
+      "Branch ID": "58",
+      "Date": "2026-12-16",
+      "Slot Time": "20:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Sayaji Hotel, Wakad",
+      "Branch ID": "58",
+      "Date": "2026-12-16",
+      "Slot Time": "21:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Sayaji Hotel, Wakad",
+      "Branch ID": "58",
+      "Date": "2026-12-16",
+      "Slot Time": "21:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Sayaji Hotel, Wakad",
+      "Branch ID": "58",
+      "Date": "2026-12-16",
+      "Slot Time": "22:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Sayaji Hotel, Wakad",
+      "Branch ID": "58",
+      "Date": "2026-12-16",
+      "Slot Time": "22:30:00",
+      "Error": "Failed to fetch"
     },
     {
       "Branch": "Sayaji Hotel, Wakad",
@@ -380251,6 +382524,139 @@
       "Plan": "Christmas Deal(4@3629)",
       "Price": 907,
       "Original Price": 979
+    },
+    {
+      "Branch": "Waltair Road Vizag",
+      "Branch ID": "270",
+      "Date": "2026-12-16",
+      "Slot Time": "12:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Waltair Road Vizag",
+      "Branch ID": "270",
+      "Date": "2026-12-16",
+      "Slot Time": "12:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Waltair Road Vizag",
+      "Branch ID": "270",
+      "Date": "2026-12-16",
+      "Slot Time": "13:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Waltair Road Vizag",
+      "Branch ID": "270",
+      "Date": "2026-12-16",
+      "Slot Time": "13:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Waltair Road Vizag",
+      "Branch ID": "270",
+      "Date": "2026-12-16",
+      "Slot Time": "14:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Waltair Road Vizag",
+      "Branch ID": "270",
+      "Date": "2026-12-16",
+      "Slot Time": "14:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Waltair Road Vizag",
+      "Branch ID": "270",
+      "Date": "2026-12-16",
+      "Slot Time": "15:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Waltair Road Vizag",
+      "Branch ID": "270",
+      "Date": "2026-12-16",
+      "Slot Time": "15:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Waltair Road Vizag",
+      "Branch ID": "270",
+      "Date": "2026-12-16",
+      "Slot Time": "15:45:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Waltair Road Vizag",
+      "Branch ID": "270",
+      "Date": "2026-12-16",
+      "Slot Time": "18:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Waltair Road Vizag",
+      "Branch ID": "270",
+      "Date": "2026-12-16",
+      "Slot Time": "19:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Waltair Road Vizag",
+      "Branch ID": "270",
+      "Date": "2026-12-16",
+      "Slot Time": "19:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Waltair Road Vizag",
+      "Branch ID": "270",
+      "Date": "2026-12-16",
+      "Slot Time": "20:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Waltair Road Vizag",
+      "Branch ID": "270",
+      "Date": "2026-12-16",
+      "Slot Time": "20:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Waltair Road Vizag",
+      "Branch ID": "270",
+      "Date": "2026-12-16",
+      "Slot Time": "21:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Waltair Road Vizag",
+      "Branch ID": "270",
+      "Date": "2026-12-16",
+      "Slot Time": "21:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Waltair Road Vizag",
+      "Branch ID": "270",
+      "Date": "2026-12-16",
+      "Slot Time": "22:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Waltair Road Vizag",
+      "Branch ID": "270",
+      "Date": "2026-12-16",
+      "Slot Time": "22:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Waltair Road Vizag",
+      "Branch ID": "270",
+      "Date": "2026-12-16",
+      "Slot Time": "22:45:00",
+      "Error": "Failed to fetch"
     },
     {
       "Branch": "Waltair Road Vizag",
@@ -402559,6 +404965,160 @@
       "Plan": "Christmas Deal(4@3699)",
       "Price": 925,
       "Original Price": 999
+    },
+    {
+      "Branch": "NEXUS SANTHINIKETHAN ,WHITEFIELD",
+      "Branch ID": "301",
+      "Date": "2026-12-16",
+      "Slot Time": "12:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "NEXUS SANTHINIKETHAN ,WHITEFIELD",
+      "Branch ID": "301",
+      "Date": "2026-12-16",
+      "Slot Time": "12:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "NEXUS SANTHINIKETHAN ,WHITEFIELD",
+      "Branch ID": "301",
+      "Date": "2026-12-16",
+      "Slot Time": "13:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "NEXUS SANTHINIKETHAN ,WHITEFIELD",
+      "Branch ID": "301",
+      "Date": "2026-12-16",
+      "Slot Time": "13:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "NEXUS SANTHINIKETHAN ,WHITEFIELD",
+      "Branch ID": "301",
+      "Date": "2026-12-16",
+      "Slot Time": "14:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "NEXUS SANTHINIKETHAN ,WHITEFIELD",
+      "Branch ID": "301",
+      "Date": "2026-12-16",
+      "Slot Time": "14:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "NEXUS SANTHINIKETHAN ,WHITEFIELD",
+      "Branch ID": "301",
+      "Date": "2026-12-16",
+      "Slot Time": "15:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "NEXUS SANTHINIKETHAN ,WHITEFIELD",
+      "Branch ID": "301",
+      "Date": "2026-12-16",
+      "Slot Time": "15:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "NEXUS SANTHINIKETHAN ,WHITEFIELD",
+      "Branch ID": "301",
+      "Date": "2026-12-16",
+      "Slot Time": "16:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "NEXUS SANTHINIKETHAN ,WHITEFIELD",
+      "Branch ID": "301",
+      "Date": "2026-12-16",
+      "Slot Time": "16:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "NEXUS SANTHINIKETHAN ,WHITEFIELD",
+      "Branch ID": "301",
+      "Date": "2026-12-16",
+      "Slot Time": "17:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "NEXUS SANTHINIKETHAN ,WHITEFIELD",
+      "Branch ID": "301",
+      "Date": "2026-12-16",
+      "Slot Time": "17:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "NEXUS SANTHINIKETHAN ,WHITEFIELD",
+      "Branch ID": "301",
+      "Date": "2026-12-16",
+      "Slot Time": "18:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "NEXUS SANTHINIKETHAN ,WHITEFIELD",
+      "Branch ID": "301",
+      "Date": "2026-12-16",
+      "Slot Time": "18:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "NEXUS SANTHINIKETHAN ,WHITEFIELD",
+      "Branch ID": "301",
+      "Date": "2026-12-16",
+      "Slot Time": "19:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "NEXUS SANTHINIKETHAN ,WHITEFIELD",
+      "Branch ID": "301",
+      "Date": "2026-12-16",
+      "Slot Time": "19:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "NEXUS SANTHINIKETHAN ,WHITEFIELD",
+      "Branch ID": "301",
+      "Date": "2026-12-16",
+      "Slot Time": "20:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "NEXUS SANTHINIKETHAN ,WHITEFIELD",
+      "Branch ID": "301",
+      "Date": "2026-12-16",
+      "Slot Time": "20:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "NEXUS SANTHINIKETHAN ,WHITEFIELD",
+      "Branch ID": "301",
+      "Date": "2026-12-16",
+      "Slot Time": "21:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "NEXUS SANTHINIKETHAN ,WHITEFIELD",
+      "Branch ID": "301",
+      "Date": "2026-12-16",
+      "Slot Time": "21:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "NEXUS SANTHINIKETHAN ,WHITEFIELD",
+      "Branch ID": "301",
+      "Date": "2026-12-16",
+      "Slot Time": "22:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "NEXUS SANTHINIKETHAN ,WHITEFIELD",
+      "Branch ID": "301",
+      "Date": "2026-12-16",
+      "Slot Time": "22:30:00",
+      "Error": "Failed to fetch"
     },
     {
       "Branch": "NEXUS SANTHINIKETHAN ,WHITEFIELD",
@@ -429091,6 +431651,160 @@
       "Plan": "Christmas Deal(4@3129)",
       "Price": 782,
       "Original Price": 829
+    },
+    {
+      "Branch": "Yelahanka",
+      "Branch ID": "94",
+      "Date": "2026-12-16",
+      "Slot Time": "12:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Yelahanka",
+      "Branch ID": "94",
+      "Date": "2026-12-16",
+      "Slot Time": "12:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Yelahanka",
+      "Branch ID": "94",
+      "Date": "2026-12-16",
+      "Slot Time": "13:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Yelahanka",
+      "Branch ID": "94",
+      "Date": "2026-12-16",
+      "Slot Time": "13:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Yelahanka",
+      "Branch ID": "94",
+      "Date": "2026-12-16",
+      "Slot Time": "14:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Yelahanka",
+      "Branch ID": "94",
+      "Date": "2026-12-16",
+      "Slot Time": "14:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Yelahanka",
+      "Branch ID": "94",
+      "Date": "2026-12-16",
+      "Slot Time": "15:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Yelahanka",
+      "Branch ID": "94",
+      "Date": "2026-12-16",
+      "Slot Time": "15:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Yelahanka",
+      "Branch ID": "94",
+      "Date": "2026-12-16",
+      "Slot Time": "16:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Yelahanka",
+      "Branch ID": "94",
+      "Date": "2026-12-16",
+      "Slot Time": "16:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Yelahanka",
+      "Branch ID": "94",
+      "Date": "2026-12-16",
+      "Slot Time": "17:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Yelahanka",
+      "Branch ID": "94",
+      "Date": "2026-12-16",
+      "Slot Time": "17:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Yelahanka",
+      "Branch ID": "94",
+      "Date": "2026-12-16",
+      "Slot Time": "18:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Yelahanka",
+      "Branch ID": "94",
+      "Date": "2026-12-16",
+      "Slot Time": "18:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Yelahanka",
+      "Branch ID": "94",
+      "Date": "2026-12-16",
+      "Slot Time": "19:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Yelahanka",
+      "Branch ID": "94",
+      "Date": "2026-12-16",
+      "Slot Time": "19:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Yelahanka",
+      "Branch ID": "94",
+      "Date": "2026-12-16",
+      "Slot Time": "20:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Yelahanka",
+      "Branch ID": "94",
+      "Date": "2026-12-16",
+      "Slot Time": "20:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Yelahanka",
+      "Branch ID": "94",
+      "Date": "2026-12-16",
+      "Slot Time": "21:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Yelahanka",
+      "Branch ID": "94",
+      "Date": "2026-12-16",
+      "Slot Time": "21:30:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Yelahanka",
+      "Branch ID": "94",
+      "Date": "2026-12-16",
+      "Slot Time": "22:00:00",
+      "Error": "Failed to fetch"
+    },
+    {
+      "Branch": "Yelahanka",
+      "Branch ID": "94",
+      "Date": "2026-12-16",
+      "Slot Time": "22:30:00",
+      "Error": "Failed to fetch"
     },
     {
       "Branch": "Yelahanka",
